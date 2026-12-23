@@ -98,7 +98,6 @@ optional Google Drive sync — all working offline first.
 |:--|:--|:--|
 | 📚 [**WoW Reader**](https://play.google.com/store/apps/details?id=com.whisper.wowreader) | Offline EPUB/PDF/MOBI reader for Myanmar readers, live on Google Play | `Java` `Android` |
 | 🦉 [**boko**](https://github.com/whispermmepub/boko) | Document-to-ebook tooling (DOCX → EPUB and friends) | `Rust` |
-| 🔤 [**myanmar-yoe-shin-fonts**](https://github.com/whispermmepub/myanmar-yoe-shin-fonts) | Myanmar font collection — free for personal use | `HTML` |
 | 📖 [**wow-books**](https://github.com/whispermmepub/wow-books) | Myanmar book library collection with responsive design | `HTML` |
 | 📝 [**blog**](https://github.com/whispermmepub/blog) | Myanmar book review blog | `HTML` |
 | 🤖 **Bots & tools** | Telegram/Facebook automation, book search, converters, and other small utilities | `Python` `TypeScript` |
