@@ -34,9 +34,13 @@
 
 ## မင်္ဂလာပါ 👋 · Hello, I'm AungSoe Moe
 
-I'm a **Myanmar app developer** and the maker behind **Whisper Of Words** — a small studio crafting reading tools for Myanmar readers, wherever they are.
+I'm the creator behind **Whisper Of Words** — making quality Myanmar ebooks that can be read on any device: phone, Kindle, and tablet alike.
 
-ကျွန်တော်က မြန်မာစာဖတ်သူတွေအတွက် app တွေ ဖန်တီးနေတဲ့ developer တစ်ယောက်ပါ။ စာအုပ်တွေကို ဖုန်းတစ်လုံးတည်းနဲ့ အင်တာနက်မလိုဘဲ ဖတ်နိုင်ဖို့၊ မြန်မာစာ လှလှပပ ပေါ်ဖို့၊ စာဖတ်တဲ့ အလေ့အထ မပျက်ဖို့ — ဒါတွေက ကျွန်တော့် ရည်ရွယ်ချက်ပါ။
+For the Whisper Of Words community, I build **WoW Reader**, an offline EPUB converter, and useful Telegram bots that make Myanmar books easier to create, convert, and enjoy everywhere.
+
+ကျွန်တော်က မြန်မာစာအုပ်တွေကို phone, Kindle, tablet စတဲ့ device ပေါင်းစုံမှာ ဖတ်နိုင်ဖို့နဲ့ အရည်အသွေးကောင်းတဲ့ မြန်မာစာအုပ်တွေ ဖန်တီးနေသူပါ။
+
+Whisper Of Words အဖွဲ့ဝင်တွေအတွက် WoW Reader, offline EPUB converter နဲ့ အသုံးဝင်တဲ့ Telegram bot တွေ ပြုလုပ်ပေးနေပါတယ်။
 
 - 📚 Building **WoW Reader** — an offline-first EPUB / PDF / MOBI reader on Google Play
 - 🇲🇲 Focused on Myanmar typography, dictionaries, and reading experience
